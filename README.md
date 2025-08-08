@@ -26,6 +26,3 @@ A custom form builder built with the MERN stack and Tailwind CSS.
 ## Deployment
 - You can deploy the frontend to Vercel/Netlify and backend to Render/Heroku.
 
-## Note
-- Do not commit your MongoDB credentials.
-- The `uploads` folder is ignored by default.
