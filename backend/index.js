@@ -10,8 +10,7 @@ app.use('/uploads', express.static('uploads'));
 
 // MongoDB connection (to be set up by you)
 // Add your MongoDB connection string below:
-// Example: mongoose.connect('mongodb+srv://username:password@cluster.mongodb.net/dbname', { useNewUrlParser: true, useUnifiedTopology: true });
-// mongoose.connect('YOUR_MONGODB_URI', { useNewUrlParser: true, useUnifiedTopology: true });
+
 
 // Models
 const Form = require('./models/Form');
